@@ -1,0 +1,6 @@
+{
+  "$schema": "https://context7.com/schema/docs7.json",
+  "name": "Blender Docs",
+  "colors": { "primary": "#EA7600" },
+  "navigation": { "groups": [ { "group": "Guide", "pages": ["index"] } ] }
+}
